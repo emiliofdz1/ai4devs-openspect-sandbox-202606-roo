@@ -156,3 +156,4 @@ El sistema permite cargar y procesar archivos CSV, transformando su contenido en
 
 El prompt cumple los tres pilares de forma explícita y el resultado refleja cada uno: el rol marca el registro, la tarea asegura el contenido y las restricciones controlan el formato y el nivel de detalle. Esto confirma que la separación de los pilares produce una salida predecible y alineada con lo solicitado.
 
+Version final
